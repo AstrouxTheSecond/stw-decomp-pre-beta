@@ -1,0 +1,95 @@
+﻿using System;
+using Cpp2IlInjected;
+
+namespace UnityEngine.Rendering
+{
+	// Token: 0x020001E3 RID: 483
+	[Token(Token = "0x20001E3")]
+	public enum BuiltinShaderDefine
+	{
+		// Token: 0x0400055E RID: 1374
+		[Token(Token = "0x400055E")]
+		UNITY_NO_DXT5nm,
+		// Token: 0x0400055F RID: 1375
+		[Token(Token = "0x400055F")]
+		UNITY_NO_RGBM,
+		// Token: 0x04000560 RID: 1376
+		[Token(Token = "0x4000560")]
+		UNITY_USE_NATIVE_HDR,
+		// Token: 0x04000561 RID: 1377
+		[Token(Token = "0x4000561")]
+		UNITY_ENABLE_REFLECTION_BUFFERS,
+		// Token: 0x04000562 RID: 1378
+		[Token(Token = "0x4000562")]
+		UNITY_FRAMEBUFFER_FETCH_AVAILABLE,
+		// Token: 0x04000563 RID: 1379
+		[Token(Token = "0x4000563")]
+		UNITY_ENABLE_NATIVE_SHADOW_LOOKUPS,
+		// Token: 0x04000564 RID: 1380
+		[Token(Token = "0x4000564")]
+		UNITY_METAL_SHADOWS_USE_POINT_FILTERING,
+		// Token: 0x04000565 RID: 1381
+		[Token(Token = "0x4000565")]
+		UNITY_NO_CUBEMAP_ARRAY,
+		// Token: 0x04000566 RID: 1382
+		[Token(Token = "0x4000566")]
+		UNITY_NO_SCREENSPACE_SHADOWS,
+		// Token: 0x04000567 RID: 1383
+		[Token(Token = "0x4000567")]
+		UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS,
+		// Token: 0x04000568 RID: 1384
+		[Token(Token = "0x4000568")]
+		UNITY_PBS_USE_BRDF1,
+		// Token: 0x04000569 RID: 1385
+		[Token(Token = "0x4000569")]
+		UNITY_PBS_USE_BRDF2,
+		// Token: 0x0400056A RID: 1386
+		[Token(Token = "0x400056A")]
+		UNITY_PBS_USE_BRDF3,
+		// Token: 0x0400056B RID: 1387
+		[Token(Token = "0x400056B")]
+		UNITY_NO_FULL_STANDARD_SHADER,
+		// Token: 0x0400056C RID: 1388
+		[Token(Token = "0x400056C")]
+		UNITY_SPECCUBE_BOX_PROJECTION,
+		// Token: 0x0400056D RID: 1389
+		[Token(Token = "0x400056D")]
+		UNITY_SPECCUBE_BLENDING,
+		// Token: 0x0400056E RID: 1390
+		[Token(Token = "0x400056E")]
+		UNITY_ENABLE_DETAIL_NORMALMAP,
+		// Token: 0x0400056F RID: 1391
+		[Token(Token = "0x400056F")]
+		SHADER_API_MOBILE,
+		// Token: 0x04000570 RID: 1392
+		[Token(Token = "0x4000570")]
+		SHADER_API_DESKTOP,
+		// Token: 0x04000571 RID: 1393
+		[Token(Token = "0x4000571")]
+		UNITY_HARDWARE_TIER1,
+		// Token: 0x04000572 RID: 1394
+		[Token(Token = "0x4000572")]
+		UNITY_HARDWARE_TIER2,
+		// Token: 0x04000573 RID: 1395
+		[Token(Token = "0x4000573")]
+		UNITY_HARDWARE_TIER3,
+		// Token: 0x04000574 RID: 1396
+		[Token(Token = "0x4000574")]
+		UNITY_COLORSPACE_GAMMA,
+		// Token: 0x04000575 RID: 1397
+		[Token(Token = "0x4000575")]
+		UNITY_LIGHT_PROBE_PROXY_VOLUME,
+		// Token: 0x04000576 RID: 1398
+		[Token(Token = "0x4000576")]
+		UNITY_HALF_PRECISION_FRAGMENT_SHADER_REGISTERS,
+		// Token: 0x04000577 RID: 1399
+		[Token(Token = "0x4000577")]
+		UNITY_LIGHTMAP_DLDR_ENCODING,
+		// Token: 0x04000578 RID: 1400
+		[Token(Token = "0x4000578")]
+		UNITY_LIGHTMAP_RGBM_ENCODING,
+		// Token: 0x04000579 RID: 1401
+		[Token(Token = "0x4000579")]
+		UNITY_LIGHTMAP_FULL_HDR
+	}
+}

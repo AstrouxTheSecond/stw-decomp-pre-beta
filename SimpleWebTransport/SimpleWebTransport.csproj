@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{51849061-9A16-4643-A957-98450CC1C21C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SimpleWebTransport</RootNamespace>
+    <AssemblyName>SimpleWebTransport</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="-PrivateImplementationDetails-.cs" />
+    <Compile Include="Cpp2IlInjected\AddressAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\AnalysisFailedException.cs" />
+    <Compile Include="Cpp2IlInjected\AttributeAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\FieldOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\MetadataOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\TokenAttribute.cs" />
+    <Compile Include="Mirror\SimpleWeb\ArrayBuffer.cs" />
+    <Compile Include="Mirror\SimpleWeb\BufferBucket.cs" />
+    <Compile Include="Mirror\SimpleWeb\BufferPool.cs" />
+    <Compile Include="Mirror\SimpleWeb\ClientHandshake.cs" />
+    <Compile Include="Mirror\SimpleWeb\ClientSslHelper.cs" />
+    <Compile Include="Mirror\SimpleWeb\ClientState.cs" />
+    <Compile Include="Mirror\SimpleWeb\Connection.cs" />
+    <Compile Include="Mirror\SimpleWeb\Constants.cs" />
+    <Compile Include="Mirror\SimpleWeb\EventType.cs" />
+    <Compile Include="Mirror\SimpleWeb\Extensions.cs" />
+    <Compile Include="Mirror\SimpleWeb\IBufferOwner.cs" />
+    <Compile Include="Mirror\SimpleWeb\Log.cs" />
+    <Compile Include="Mirror\SimpleWeb\MaskHelper.cs" />
+    <Compile Include="Mirror\SimpleWeb\Message.cs" />
+    <Compile Include="Mirror\SimpleWeb\MessageProcessor.cs" />
+    <Compile Include="Mirror\SimpleWeb\ReadHelper.cs" />
+    <Compile Include="Mirror\SimpleWeb\ReadHelperException.cs" />
+    <Compile Include="Mirror\SimpleWeb\ReceiveLoop.cs" />
+    <Compile Include="Mirror\SimpleWeb\SendLoop.cs" />
+    <Compile Include="Mirror\SimpleWeb\SendLoopConfig.cs" />
+    <Compile Include="Mirror\SimpleWeb\ServerHandshake.cs" />
+    <Compile Include="Mirror\SimpleWeb\ServerSslHelper.cs" />
+    <Compile Include="Mirror\SimpleWeb\SimpleWebClient.cs" />
+    <Compile Include="Mirror\SimpleWeb\SimpleWebJSLib.cs" />
+    <Compile Include="Mirror\SimpleWeb\SimpleWebServer.cs" />
+    <Compile Include="Mirror\SimpleWeb\SimpleWebTransport.cs" />
+    <Compile Include="Mirror\SimpleWeb\SslConfig.cs" />
+    <Compile Include="Mirror\SimpleWeb\SslConfigLoader.cs" />
+    <Compile Include="Mirror\SimpleWeb\TcpConfig.cs" />
+    <Compile Include="Mirror\SimpleWeb\Utils.cs" />
+    <Compile Include="Mirror\SimpleWeb\WebSocketClientStandAlone.cs" />
+    <Compile Include="Mirror\SimpleWeb\WebSocketClientWebGl.cs" />
+    <Compile Include="Mirror\SimpleWeb\WebSocketServer.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Mirror\Mirror.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C215}</Project>
+      <Name>Mirror</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C218}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C221}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.CoreModule\UnityEngine.CoreModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C22F}</Project>
+      <Name>UnityEngine.CoreModule</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

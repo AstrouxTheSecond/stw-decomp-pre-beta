@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{51849061-9A16-4643-A957-98450CC1C215}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Mirror</RootNamespace>
+    <AssemblyName>Mirror</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccurateInterval.cs" />
+    <Compile Include="AddPlayerMessage.cs" />
+    <Compile Include="Batcher.cs" />
+    <Compile Include="ChangeOwnerMessage.cs" />
+    <Compile Include="Channels.cs" />
+    <Compile Include="ClientAttribute.cs" />
+    <Compile Include="ClientCallbackAttribute.cs" />
+    <Compile Include="ClientRpcAttribute.cs" />
+    <Compile Include="CommandAttribute.cs" />
+    <Compile Include="CommandMessage.cs" />
+    <Compile Include="Compression.cs" />
+    <Compile Include="ConnectState.cs" />
+    <Compile Include="Cpp2IlInjected\AddressAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\AnalysisFailedException.cs" />
+    <Compile Include="Cpp2IlInjected\AttributeAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\FieldOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\MetadataOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\TokenAttribute.cs" />
+    <Compile Include="DeltaCompression.cs" />
+    <Compile Include="EntityStateMessage.cs" />
+    <Compile Include="ExponentialMovingAverage.cs" />
+    <Compile Include="Extensions.cs" />
+    <Compile Include="HostMode.cs" />
+    <Compile Include="InterestManagement.cs" />
+    <Compile Include="LocalConnectionToClient.cs" />
+    <Compile Include="LocalConnectionToServer.cs" />
+    <Compile Include="Mathd.cs" />
+    <Compile Include="MessagePacking.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="NetworkAuthenticator.cs" />
+    <Compile Include="NetworkBehaviour.cs" />
+    <Compile Include="NetworkBehaviourSyncVar.cs" />
+    <Compile Include="NetworkClient.cs" />
+    <Compile Include="NetworkConnection.cs" />
+    <Compile Include="NetworkConnectionToClient.cs" />
+    <Compile Include="NetworkConnectionToServer.cs" />
+    <Compile Include="NetworkDiagnostics.cs" />
+    <Compile Include="NetworkIdentity.cs" />
+    <Compile Include="NetworkIdentitySerialization.cs" />
+    <Compile Include="NetworkLoop.cs" />
+    <Compile Include="NetworkManager.cs" />
+    <Compile Include="NetworkManagerHUD.cs" />
+    <Compile Include="NetworkManagerMode.cs" />
+    <Compile Include="NetworkMessage.cs" />
+    <Compile Include="NetworkMessageDelegate.cs" />
+    <Compile Include="NetworkMessages.cs" />
+    <Compile Include="NetworkPingMessage.cs" />
+    <Compile Include="NetworkPongMessage.cs" />
+    <Compile Include="NetworkReader.cs" />
+    <Compile Include="NetworkReaderExtensions.cs" />
+    <Compile Include="NetworkReaderPool.cs" />
+    <Compile Include="NetworkReaderPooled.cs" />
+    <Compile Include="NetworkServer.cs" />
+    <Compile Include="NetworkStartPosition.cs" />
+    <Compile Include="NetworkTime.cs" />
+    <Compile Include="NetworkWriter.cs" />
+    <Compile Include="NetworkWriterExtensions.cs" />
+    <Compile Include="NetworkWriterPool.cs" />
+    <Compile Include="NetworkWriterPooled.cs" />
+    <Compile Include="NotReadyMessage.cs" />
+    <Compile Include="ObjectDestroyMessage.cs" />
+    <Compile Include="ObjectHideMessage.cs" />
+    <Compile Include="ObjectSpawnFinishedMessage.cs" />
+    <Compile Include="ObjectSpawnStartedMessage.cs" />
+    <Compile Include="PlayerSpawnMethod.cs" />
+    <Compile Include="Pool.cs" />
+    <Compile Include="PooledNetworkReader.cs" />
+    <Compile Include="PooledNetworkWriter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reader.cs" />
+    <Compile Include="ReadyMessage.cs" />
+    <Compile Include="RemoteCalls\Invoker.cs" />
+    <Compile Include="RemoteCalls\RemoteCallDelegate.cs" />
+    <Compile Include="RemoteCalls\RemoteCallType.cs" />
+    <Compile Include="RemoteCalls\RemoteProcedureCalls.cs" />
+    <Compile Include="RpcBufferMessage.cs" />
+    <Compile Include="RpcMessage.cs" />
+    <Compile Include="SceneAttribute.cs" />
+    <Compile Include="SceneMessage.cs" />
+    <Compile Include="SceneOperation.cs" />
+    <Compile Include="ServerAttribute.cs" />
+    <Compile Include="ServerCallbackAttribute.cs" />
+    <Compile Include="ShowInInspectorAttribute.cs" />
+    <Compile Include="Snapshot.cs" />
+    <Compile Include="SnapshotInterpolation.cs" />
+    <Compile Include="SortedListExtensions.cs" />
+    <Compile Include="SpawnDelegate.cs" />
+    <Compile Include="SpawnHandlerDelegate.cs" />
+    <Compile Include="SpawnMessage.cs" />
+    <Compile Include="SyncDictionary.cs" />
+    <Compile Include="SyncDirection.cs" />
+    <Compile Include="SyncHashSet.cs" />
+    <Compile Include="SyncIDictionary.cs" />
+    <Compile Include="SyncList.cs" />
+    <Compile Include="SyncMode.cs" />
+    <Compile Include="SyncObject.cs" />
+    <Compile Include="SyncSet.cs" />
+    <Compile Include="SyncSortedSet.cs" />
+    <Compile Include="SyncVarAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\IsReadOnlyAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\IsUnmanagedAttribute.cs" />
+    <Compile Include="TargetRpcAttribute.cs" />
+    <Compile Include="TimeSample.cs" />
+    <Compile Include="TimeSnapshot.cs" />
+    <Compile Include="TimeSnapshotMessage.cs" />
+    <Compile Include="Transport.cs" />
+    <Compile Include="TransportError.cs" />
+    <Compile Include="Unbatcher.cs" />
+    <Compile Include="UnityEventNetworkConnection.cs" />
+    <Compile Include="UnSpawnDelegate.cs" />
+    <Compile Include="Utils.cs" />
+    <Compile Include="Vector3Long.cs" />
+    <Compile Include="Visibility.cs" />
+    <Compile Include="Writer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C218}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Core\System.Core.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C21E}</Project>
+      <Name>System.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C221}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.CoreModule\UnityEngine.CoreModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C22F}</Project>
+      <Name>UnityEngine.CoreModule</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

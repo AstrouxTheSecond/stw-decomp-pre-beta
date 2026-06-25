@@ -1,0 +1,364 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{51849061-9A16-4643-A957-98450CC1C20D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Assembly-CSharp</RootNamespace>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="-PrivateImplementationDetails-.cs" />
+    <Compile Include="ACGIDHEBCNL.cs" />
+    <Compile Include="Actor.cs" />
+    <Compile Include="ActorParent.cs" />
+    <Compile Include="AI.cs" />
+    <Compile Include="AJFHNCDMOJL.cs" />
+    <Compile Include="AlignRigidbodyToTarget.cs" />
+    <Compile Include="AmplifyOcclusionEffect.cs" />
+    <Compile Include="AmplifyOcclusion\VersionInfo.cs" />
+    <Compile Include="AOE.cs" />
+    <Compile Include="ArchieAndrews\PrefabBrush\PB_PrefabData.cs" />
+    <Compile Include="ArchieAndrews\PrefabBrush\PB_SaveObject.cs" />
+    <Compile Include="BACEEOMPEID.cs" />
+    <Compile Include="BackstoryButton.cs" />
+    <Compile Include="BackstoryGenerator.cs" />
+    <Compile Include="BCDOKOCOFNM.cs" />
+    <Compile Include="BCNFDAKNMMG.cs" />
+    <Compile Include="BDEMFHAJHNH.cs" />
+    <Compile Include="BeautifyEffect\Beautify.cs" />
+    <Compile Include="BeautifyEffect\BeautifyProfile.cs" />
+    <Compile Include="BEPMKLNMPPF.cs" />
+    <Compile Include="BPIPHNKKBLF.cs" />
+    <Compile Include="Calcatz\WorldSpaceCanvasUI\WorldSpaceCanvasUI.cs" />
+    <Compile Include="Calcatz\WorldSpaceCanvasUI\WorldSpaceRenderModeUIElement.cs" />
+    <Compile Include="Calcatz\WorldSpaceCanvasUI\WorldSpaceUIElement.cs" />
+    <Compile Include="CameraFilterPack_Antialiasing_FXAA.cs" />
+    <Compile Include="CameraFilterPack_Blizzard.cs" />
+    <Compile Include="CameraFilterPack_Blur_Bloom.cs" />
+    <Compile Include="CameraFilterPack_Blur_Blurry.cs" />
+    <Compile Include="CameraFilterPack_Blur_Focus.cs" />
+    <Compile Include="CameraFilterPack_Colors_Adjust_PreFilters.cs" />
+    <Compile Include="CameraFilterPack_Colors_Brightness.cs" />
+    <Compile Include="CameraFilterPack_Color_BrightContrastSaturation.cs" />
+    <Compile Include="CameraFilterPack_Color_Contrast.cs" />
+    <Compile Include="CameraFilterPack_Color_RGB.cs" />
+    <Compile Include="CameraFilterPack_Color_Sepia.cs" />
+    <Compile Include="CameraFilterPack_Drawing_Comics.cs" />
+    <Compile Include="CameraFilterPack_Drawing_EnhancedComics.cs" />
+    <Compile Include="CameraFilterPack_Drawing_Manga.cs" />
+    <Compile Include="CameraFilterPack_Drawing_Manga_Color.cs" />
+    <Compile Include="CameraFilterPack_Drawing_Manga_Flash.cs" />
+    <Compile Include="CameraFilterPack_Drawing_Manga_FlashWhite.cs" />
+    <Compile Include="CameraFilterPack_Drawing_Toon.cs" />
+    <Compile Include="CameraFilterPack_Edge_Edge_filter.cs" />
+    <Compile Include="CameraFilterPack_Film_Grain.cs" />
+    <Compile Include="CameraFilterPack_FX_8bits.cs" />
+    <Compile Include="CameraFilterPack_FX_8bits_gb.cs" />
+    <Compile Include="CameraFilterPack_FX_Glitch1.cs" />
+    <Compile Include="CameraFilterPack_NightVision_4.cs" />
+    <Compile Include="CameraFilterPack_Oculus_NightVision1.cs" />
+    <Compile Include="CameraFilterPack_TV_Artefact.cs" />
+    <Compile Include="CameraFilterPack_TV_Old_Movie.cs" />
+    <Compile Include="CameraFilterPack_TV_Old_Movie_2.cs" />
+    <Compile Include="CameraFilterPack_TV_Vcr.cs" />
+    <Compile Include="CameraFilterPack_TV_VHS.cs" />
+    <Compile Include="CameraFilterPack_VHS_Tracking.cs" />
+    <Compile Include="CBOFNEINJDM.cs" />
+    <Compile Include="CeilingDetector.cs" />
+    <Compile Include="Censor.cs" />
+    <Compile Include="CFIPNDCOCGH.cs" />
+    <Compile Include="CharacterCustomization.cs" />
+    <Compile Include="CharacterModelData.cs" />
+    <Compile Include="ChatSystem.cs" />
+    <Compile Include="CIABFIKDHGH.cs" />
+    <Compile Include="ClickToMoveController.cs" />
+    <Compile Include="CMF\AdvancedWalkerController.cs" />
+    <Compile Include="CMF\AnimationControl.cs" />
+    <Compile Include="CMF\AudioControl.cs" />
+    <Compile Include="CMF\CameraController.cs" />
+    <Compile Include="CMF\CameraDistanceRaycaster.cs" />
+    <Compile Include="CMF\CameraInput.cs" />
+    <Compile Include="CMF\CameraJoystickInput.cs" />
+    <Compile Include="CMF\CameraMouseInput.cs" />
+    <Compile Include="CMF\CharacterInput.cs" />
+    <Compile Include="CMF\CharacterJoystickInput.cs" />
+    <Compile Include="CMF\CharacterKeyboardInput.cs" />
+    <Compile Include="CMF\Controller.cs" />
+    <Compile Include="CMF\DemoMenu.cs" />
+    <Compile Include="CMF\DisableShadows.cs" />
+    <Compile Include="CMF\FlipAtRightAngle.cs" />
+    <Compile Include="CMF\FPSCounter.cs" />
+    <Compile Include="CMF\GravityTunnel.cs" />
+    <Compile Include="CMF\MouseCursorLock.cs" />
+    <Compile Include="CMF\Mover.cs" />
+    <Compile Include="CMF\MovingPlatform.cs" />
+    <Compile Include="CMF\RotateObject.cs" />
+    <Compile Include="CMF\Sensor.cs" />
+    <Compile Include="CMF\SidescrollerController.cs" />
+    <Compile Include="CMF\SimpleWalkerController.cs" />
+    <Compile Include="CMF\SmoothPosition.cs" />
+    <Compile Include="CMF\SmoothRotation.cs" />
+    <Compile Include="CMF\ThirdPersonCameraController.cs" />
+    <Compile Include="CMF\TriggerArea.cs" />
+    <Compile Include="CMF\TurnTowardCameraDirection.cs" />
+    <Compile Include="CMF\TurnTowardControllerVelocity.cs" />
+    <Compile Include="CMF\TurnTowardTransformDirection.cs" />
+    <Compile Include="COAJEKDNOKI.cs" />
+    <Compile Include="Cpp2IlInjected\AddressAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\AnalysisFailedException.cs" />
+    <Compile Include="Cpp2IlInjected\AttributeAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\FieldOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\MetadataOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\TokenAttribute.cs" />
+    <Compile Include="CreateProjectile.cs" />
+    <Compile Include="Credits.cs" />
+    <Compile Include="CUIColorPicker.cs" />
+    <Compile Include="Custard.cs" />
+    <Compile Include="CustomLobbySystem.cs" />
+    <Compile Include="DANKGHEAPCG.cs" />
+    <Compile Include="Demo.cs" />
+    <Compile Include="DestroyAfterTimer.cs" />
+    <Compile Include="DetectionEvent.cs" />
+    <Compile Include="DisableOnMobile.cs" />
+    <Compile Include="DisplaySceneName.cs" />
+    <Compile Include="DJHLJBJEMBN.cs" />
+    <Compile Include="ECMAAJBBCLJ.cs" />
+    <Compile Include="EELECLABBGB.cs" />
+    <Compile Include="ELBACAGPJCL.cs" />
+    <Compile Include="ELILNPLGGEF.cs" />
+    <Compile Include="EnableDepthTexture.cs" />
+    <Compile Include="EOGAKBPDLDF.cs" />
+    <Compile Include="Equipment.cs" />
+    <Compile Include="FDNBGAJJNAP.cs" />
+    <Compile Include="FKLPCLBGFID.cs" />
+    <Compile Include="FlashlightScript.cs" />
+    <Compile Include="FootstepSoundController.cs" />
+    <Compile Include="FrameRateOptimizer.cs" />
+    <Compile Include="GBIHNNKAEDH.cs" />
+    <Compile Include="GFLMEAABAAF.cs" />
+    <Compile Include="GLPKMDKKOPC.cs" />
+    <Compile Include="HAILPBMLDMN.cs" />
+    <Compile Include="HatCollectable.cs" />
+    <Compile Include="HealthBarTemplate.cs" />
+    <Compile Include="HEIIGBGGDJN.cs" />
+    <Compile Include="HHCOBAPHIBJ.cs" />
+    <Compile Include="IDFFHKJBJCC.cs" />
+    <Compile Include="IGOHDKNOKNM.cs" />
+    <Compile Include="IJOCNEFLFGM.cs" />
+    <Compile Include="ImageEffectBase.cs" />
+    <Compile Include="JCHPCLCPJNH.cs" />
+    <Compile Include="JEANMHBBIGP.cs" />
+    <Compile Include="JHNGBHPBBEK.cs" />
+    <Compile Include="KAJKJICBJKK.cs" />
+    <Compile Include="KBBONFJOFHG.cs" />
+    <Compile Include="KBJHMBAHJGE.cs" />
+    <Compile Include="KDBLFIBNEKN.cs" />
+    <Compile Include="KINPFMKIICF.cs" />
+    <Compile Include="LFMONJKMNIF.cs" />
+    <Compile Include="LGABBHMEPDF.cs" />
+    <Compile Include="LightResizer.cs" />
+    <Compile Include="LobbySystem.cs" />
+    <Compile Include="LockRotation.cs" />
+    <Compile Include="LoginSystem.cs" />
+    <Compile Include="MainMechanics.cs" />
+    <Compile Include="MainMenu.cs" />
+    <Compile Include="MapData.cs" />
+    <Compile Include="MenuMovement.cs" />
+    <Compile Include="MenuMusic.cs" />
+    <Compile Include="Mirror\GeneratedNetworkCode.cs" />
+    <Compile Include="MKFOEJEPKMJ.cs" />
+    <Compile Include="MobileControls.cs" />
+    <Compile Include="MOJEDCDJIKJ.cs" />
+    <Compile Include="MotionBlur.cs" />
+    <Compile Include="NCDHGKAGOCK.cs" />
+    <Compile Include="NCPBOALBHKE.cs" />
+    <Compile Include="NewsSystem.cs" />
+    <Compile Include="NHPBJKLGFPN.cs" />
+    <Compile Include="NHPBPCIHFBB.cs" />
+    <Compile Include="NKEOHCDMAPP.cs" />
+    <Compile Include="NMEHPFDHBJM.cs" />
+    <Compile Include="OAMBEMJPJAD.cs" />
+    <Compile Include="OGLDJJBLBMM.cs" />
+    <Compile Include="OIJIFHEFIGG.cs" />
+    <Compile Include="OMIGCHDFGJM.cs" />
+    <Compile Include="PDLIOCPGMKD.cs" />
+    <Compile Include="PGJNGGBNKHP.cs" />
+    <Compile Include="PHFPCPABODG.cs" />
+    <Compile Include="PKONAIIKBHF.cs" />
+    <Compile Include="PlayerController.cs" />
+    <Compile Include="PlayerData.cs" />
+    <Compile Include="PlayerSample.cs" />
+    <Compile Include="PlayersOnlineText.cs" />
+    <Compile Include="PLPEPHOOCLM.cs" />
+    <Compile Include="POOKOGABHME.cs" />
+    <Compile Include="PrivateImplementationDetailsKQPLETG\__BB_OBFUSCATOR_VERSION_3_9_2.cs" />
+    <Compile Include="Projectile.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SampleNeworkManager.cs" />
+    <Compile Include="SandboxUI.cs" />
+    <Compile Include="SceneMechanics.cs" />
+    <Compile Include="SettingsMenu.cs" />
+    <Compile Include="SnapMainCamera.cs" />
+    <Compile Include="StylizedWater\EnableDepthBuffer.cs" />
+    <Compile Include="StylizedWater\StylizedWater.cs" />
+    <Compile Include="StylizedWater\StylizedWaterBlur.cs" />
+    <Compile Include="StylizedWater\StylizedWaterShadowCaster.cs" />
+    <Compile Include="SWNetworkManager.cs" />
+    <Compile Include="TeleportTransport.cs" />
+    <Compile Include="TeleportTransportButton.cs" />
+    <Compile Include="TeleportZone.cs" />
+    <Compile Include="ToggleIfGamemode.cs" />
+    <Compile Include="TwitchAnimation.cs" />
+    <Compile Include="UnityEngine\PostProcessing\AmbientOcclusionModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\AntialiasingModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\BloomModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\BuiltinDebugViewsModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\ChromaticAberrationModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\ColorGradingCurve.cs" />
+    <Compile Include="UnityEngine\PostProcessing\ColorGradingModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\DepthOfFieldModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\DitheringModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\EyeAdaptationModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\FogModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\GrainModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\MotionBlurModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\PostProcessingBehaviour.cs" />
+    <Compile Include="UnityEngine\PostProcessing\PostProcessingModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\PostProcessingProfile.cs" />
+    <Compile Include="UnityEngine\PostProcessing\ScreenSpaceReflectionModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\UserLutModel.cs" />
+    <Compile Include="UnityEngine\PostProcessing\VignetteModel.cs" />
+    <Compile Include="VersionText.cs" />
+    <Compile Include="Water.cs" />
+    <Compile Include="WeaponScript.cs" />
+    <Compile Include="Weather.cs" />
+    <Compile Include="WebGLOptimizerSpawner.cs" />
+    <Compile Include="WelcomeBackText.cs" />
+    <Compile Include="XFrameEffect\GraphicRaycasterProxy.cs" />
+    <Compile Include="XFrameEffect\PostFrameCompositor.cs" />
+    <Compile Include="XFrameEffect\XFrameFPSInfo.cs" />
+    <Compile Include="XFrameEffect\XFrameManager.cs" />
+    <Compile Include="YuME_tileGizmo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ACTk.Runtime\ACTk.Runtime.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C20A}</Project>
+      <Name>ACTk.Runtime</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Assembly-CSharp-firstpass\Assembly-CSharp-firstpass.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C20C}</Project>
+      <Name>Assembly-CSharp-firstpass</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HBAO.Runtime\HBAO.Runtime.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C20F}</Project>
+      <Name>HBAO.Runtime</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LRM\LRM.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C211}</Project>
+      <Name>LRM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Mirror\Mirror.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C215}</Project>
+      <Name>Mirror</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C218}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Newtonsoft.Json\Newtonsoft.Json.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C21B}</Project>
+      <Name>Newtonsoft.Json</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Core\System.Core.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C21E}</Project>
+      <Name>System.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C221}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.AIModule\UnityEngine.AIModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C22A}</Project>
+      <Name>UnityEngine.AIModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.AnimationModule\UnityEngine.AnimationModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C22C}</Project>
+      <Name>UnityEngine.AnimationModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.AudioModule\UnityEngine.AudioModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C22E}</Project>
+      <Name>UnityEngine.AudioModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.CoreModule\UnityEngine.CoreModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C22F}</Project>
+      <Name>UnityEngine.CoreModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.IMGUIModule\UnityEngine.IMGUIModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C234}</Project>
+      <Name>UnityEngine.IMGUIModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.ParticleSystemModule\UnityEngine.ParticleSystemModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C238}</Project>
+      <Name>UnityEngine.ParticleSystemModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.PhysicsModule\UnityEngine.PhysicsModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C23A}</Project>
+      <Name>UnityEngine.PhysicsModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.TerrainModule\UnityEngine.TerrainModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C23D}</Project>
+      <Name>UnityEngine.TerrainModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.TextRenderingModule\UnityEngine.TextRenderingModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C240}</Project>
+      <Name>UnityEngine.TextRenderingModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.UIModule\UnityEngine.UIModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C244}</Project>
+      <Name>UnityEngine.UIModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.UI\UnityEngine.UI.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C242}</Project>
+      <Name>UnityEngine.UI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.UnityWebRequestWWWModule\UnityEngine.UnityWebRequestWWWModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C247}</Project>
+      <Name>UnityEngine.UnityWebRequestWWWModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.VRModule\UnityEngine.VRModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C24A}</Project>
+      <Name>UnityEngine.VRModule</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

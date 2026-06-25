@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{51849061-9A16-4643-A957-98450CC1C20E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CodeStage.AFPSCounter.Runtime</RootNamespace>
+    <AssemblyName>CodeStage.AFPSCounter.Runtime</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CodeStage\AdvancedFPSCounter\AFPSCounter.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\AFPSInputProxy.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\CountersData\BaseCounterData.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\CountersData\DeviceInfoCounterData.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\CountersData\FPSCounterData.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\CountersData\MemoryCounterData.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\CountersData\StaticCounterData.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\CountersData\UpdatableCounterData.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\FPSLevel.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\Labels\DrawableLabel.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\Labels\LabelAnchor.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\Labels\LabelEffect.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\OperationMode.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\Utils\AFPSRenderRecorder.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\Utils\CachedNumbers.cs" />
+    <Compile Include="CodeStage\AdvancedFPSCounter\Utils\UIUtils.cs" />
+    <Compile Include="Cpp2IlInjected\AddressAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\AnalysisFailedException.cs" />
+    <Compile Include="Cpp2IlInjected\AttributeAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\FieldOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\MetadataOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\TokenAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C218}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.CoreModule\UnityEngine.CoreModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C22F}</Project>
+      <Name>UnityEngine.CoreModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.TextRenderingModule\UnityEngine.TextRenderingModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C240}</Project>
+      <Name>UnityEngine.TextRenderingModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.UIModule\UnityEngine.UIModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C244}</Project>
+      <Name>UnityEngine.UIModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.UI\UnityEngine.UI.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C242}</Project>
+      <Name>UnityEngine.UI</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

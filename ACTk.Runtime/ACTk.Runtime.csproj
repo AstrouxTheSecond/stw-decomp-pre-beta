@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{51849061-9A16-4643-A957-98450CC1C20A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ACTk.Runtime</RootNamespace>
+    <AssemblyName>ACTk.Runtime</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="-PrivateImplementationDetails-.cs" />
+    <Compile Include="CodeStage\AntiCheat\Common\ACTkByte16.cs" />
+    <Compile Include="CodeStage\AntiCheat\Common\ACTkByte4.cs" />
+    <Compile Include="CodeStage\AntiCheat\Common\ACTkByte8.cs" />
+    <Compile Include="CodeStage\AntiCheat\Common\ACTkConstants.cs" />
+    <Compile Include="CodeStage\AntiCheat\Common\ContainerHolder.cs" />
+    <Compile Include="CodeStage\AntiCheat\Common\KeepAliveBehaviour.cs" />
+    <Compile Include="CodeStage\AntiCheat\Detectors\ACTkDetectorBase.cs" />
+    <Compile Include="CodeStage\AntiCheat\Detectors\InjectionDetector.cs" />
+    <Compile Include="CodeStage\AntiCheat\Detectors\ObscuredCheatingDetector.cs" />
+    <Compile Include="CodeStage\AntiCheat\Detectors\SpeedHackDetector.cs" />
+    <Compile Include="CodeStage\AntiCheat\Detectors\TimeCheatingDetector.cs" />
+    <Compile Include="CodeStage\AntiCheat\Detectors\WallHackDetector.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\BaseWorker.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\BuildHashes.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\CodeHashGenerator.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\FileFilter.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\FileHash.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\HashGeneratorResult.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\HashGeneratorResultHandler.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\ICodeHashGenerator.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\SHA1Wrapper.cs" />
+    <Compile Include="CodeStage\AntiCheat\Genuine\CodeHash\StandaloneWindowsWorker.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\IObscuredType.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredBool.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredByte.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredChar.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredDecimal.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredDouble.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredFloat.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredInt.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredLong.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredQuaternion.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredSByte.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredShort.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredString.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredUInt.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredULong.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredUShort.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredVector2.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredVector2Int.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredVector3.cs" />
+    <Compile Include="CodeStage\AntiCheat\ObscuredTypes\ObscuredVector3Int.cs" />
+    <Compile Include="CodeStage\AntiCheat\Storage\ObscuredPrefs.cs" />
+    <Compile Include="CodeStage\AntiCheat\Time\SpeedHackProofTime.cs" />
+    <Compile Include="CodeStage\AntiCheat\Utils\Base64Utils.cs" />
+    <Compile Include="CodeStage\AntiCheat\Utils\RandomUtils.cs" />
+    <Compile Include="CodeStage\AntiCheat\Utils\StringUtils.cs" />
+    <Compile Include="CodeStage\AntiCheat\Utils\ThreadSafeRandom.cs" />
+    <Compile Include="CodeStage\AntiCheat\Utils\TimeUtils.cs" />
+    <Compile Include="CodeStage\AntiCheat\Utils\xxHash.cs" />
+    <Compile Include="Cpp2IlInjected\AddressAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\AnalysisFailedException.cs" />
+    <Compile Include="Cpp2IlInjected\AttributeAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\FieldOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\MetadataOffsetAttribute.cs" />
+    <Compile Include="Cpp2IlInjected\TokenAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C218}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C221}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.CoreModule\UnityEngine.CoreModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C22F}</Project>
+      <Name>UnityEngine.CoreModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.PhysicsModule\UnityEngine.PhysicsModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C23A}</Project>
+      <Name>UnityEngine.PhysicsModule</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnityEngine.UnityWebRequestModule\UnityEngine.UnityWebRequestModule.csproj">
+      <Project>{51849061-9A16-4643-A957-98450CC1C246}</Project>
+      <Name>UnityEngine.UnityWebRequestModule</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
